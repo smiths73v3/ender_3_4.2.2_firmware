@@ -1,4 +1,4 @@
-name: marlin_manual_build
+name: marlin_manual_build_SKR
 
 on:
   workflow_dispatch:
