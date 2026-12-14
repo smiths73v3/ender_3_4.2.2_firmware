@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'builds/default_BTT_SKR_MINI_E3_V3_0'
+      - 'builds/base_BTT_SKR_MINI_E3_V3_0.js'
 
 permissions:
   contents: write
