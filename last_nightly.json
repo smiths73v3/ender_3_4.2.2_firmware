@@ -1,62 +1,77 @@
 {
     "builds/autoLevel5x5.js": {
-        "version": "1af444b43600350b6ed32a170c2860acf9f54f69",
+        "version": "d8ff4e8e8c52aa58c3db7f2e0a8e215987b5456c",
         "md5": "4be69e5b52aa3d6cb911b94c7c12a9a3",
-        "assetId": 765388148
+        "assetId": 892979833
     },
     "builds/autoLevel5x5Lin.js": {
-        "version": "1af444b43600350b6ed32a170c2860acf9f54f69",
+        "version": "d8ff4e8e8c52aa58c3db7f2e0a8e215987b5456c",
         "md5": "dd5898b4c8de024b567618d2bcf3569d",
-        "assetId": 765388180
+        "assetId": 892979880
+    },
+    "builds/autoLevel5x5_BTT_SKR_MINI_E3_V3_0.js": {
+        "version": "d8ff4e8e8c52aa58c3db7f2e0a8e215987b5456c",
+        "md5": "7dfffea6c7e981da300a2abb462220e6",
+        "assetId": 892979937
     },
     "builds/autoLevel5x5runout.js": {
-        "version": "1af444b43600350b6ed32a170c2860acf9f54f69",
+        "version": "d8ff4e8e8c52aa58c3db7f2e0a8e215987b5456c",
         "md5": "08fbb2117e14bd50634a40085863955f",
-        "assetId": 765388224
+        "assetId": 892980015
     },
     "builds/autoLevel7x7.js": {
-        "version": "1af444b43600350b6ed32a170c2860acf9f54f69",
+        "version": "d8ff4e8e8c52aa58c3db7f2e0a8e215987b5456c",
         "md5": "2471aad1441fac5cde01bfb18ee27d2b",
-        "assetId": 765388240
+        "assetId": 892980062
     },
     "builds/autoLevel7x7Lin.js": {
-        "version": "1af444b43600350b6ed32a170c2860acf9f54f69",
+        "version": "d8ff4e8e8c52aa58c3db7f2e0a8e215987b5456c",
         "md5": "533bcecbb49111cb08d0c298ca25c7c4",
-        "assetId": 765388261
+        "assetId": 892980123
     },
     "builds/base.js": {
-        "version": "1af444b43600350b6ed32a170c2860acf9f54f69",
+        "version": "d8ff4e8e8c52aa58c3db7f2e0a8e215987b5456c",
         "md5": "706a7960fb1ddbfd1f2e85da2c9e716c",
-        "assetId": 765388282
+        "assetId": 892980171
     },
     "builds/baseLin.js": {
-        "version": "1af444b43600350b6ed32a170c2860acf9f54f69",
+        "version": "d8ff4e8e8c52aa58c3db7f2e0a8e215987b5456c",
         "md5": "26c73153e998d7b901190bdca9b227cf",
-        "assetId": 765388308
+        "assetId": 892980237
+    },
+    "builds/base_BTT_SKR_MINI_E3_V3_0.js": {
+        "version": "d8ff4e8e8c52aa58c3db7f2e0a8e215987b5456c",
+        "md5": "e71f5f974d6b3f43512ec882e43ba928",
+        "assetId": 892980295
     },
     "builds/default.js": {
-        "version": "1af444b43600350b6ed32a170c2860acf9f54f69",
+        "version": "d8ff4e8e8c52aa58c3db7f2e0a8e215987b5456c",
         "md5": "a11d2dec0f63853eb2ee7e6f856f4d84",
-        "assetId": 765388352
+        "assetId": 892980346
+    },
+    "builds/default_BTT_SKR_MINI_E3_V3_0.js": {
+        "version": "d8ff4e8e8c52aa58c3db7f2e0a8e215987b5456c",
+        "md5": "166e9fb90e25333b34d60f91d0da2225",
+        "assetId": 892980419
     },
     "builds/manualBedMesh5x5.js": {
-        "version": "1af444b43600350b6ed32a170c2860acf9f54f69",
+        "version": "d8ff4e8e8c52aa58c3db7f2e0a8e215987b5456c",
         "md5": "0b2d3cd2ab469c2316413aaf38e87d52",
-        "assetId": 765388387
+        "assetId": 892980467
     },
     "builds/manualBedMesh5x5Lin.js": {
-        "version": "1af444b43600350b6ed32a170c2860acf9f54f69",
+        "version": "d8ff4e8e8c52aa58c3db7f2e0a8e215987b5456c",
         "md5": "f0b362e5edd81bfc1ea120c754ecfae9",
-        "assetId": 765388423
+        "assetId": 892980517
     },
     "builds/manualBedMesh7x7.js": {
-        "version": "1af444b43600350b6ed32a170c2860acf9f54f69",
+        "version": "d8ff4e8e8c52aa58c3db7f2e0a8e215987b5456c",
         "md5": "b77b3b2eafaad9c58f3b7c56a1c98a9a",
-        "assetId": 765388438
+        "assetId": 892980555
     },
     "builds/manualBedMesh7x7Lin.js": {
-        "version": "1af444b43600350b6ed32a170c2860acf9f54f69",
+        "version": "d8ff4e8e8c52aa58c3db7f2e0a8e215987b5456c",
         "md5": "e0038c1b212394cc7552a4b779f55506",
-        "assetId": 765388454
+        "assetId": 892980614
     }
 }

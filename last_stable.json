@@ -9,10 +9,15 @@
         "md5": "dd5898b4c8de024b567618d2bcf3569d",
         "assetId": 747967589
     },
+    "builds/autoLevel5x5_BTT_SKR_MINI_E3_V3_0.js": {
+        "version": "2.1.3",
+        "md5": "7dfffea6c7e981da300a2abb462220e6",
+        "assetId": 892905013
+    },
     "builds/autoLevel5x5runout.js": {
-        "version": "2.1.2.10",
+        "version": "2.1.3",
         "md5": "08fbb2117e14bd50634a40085863955f",
-        "assetId": 748542935
+        "assetId": 892905089
     },
     "builds/autoLevel7x7.js": {
         "version": "2.1.3",
@@ -34,10 +39,20 @@
         "md5": "26c73153e998d7b901190bdca9b227cf",
         "assetId": 869545981
     },
+    "builds/base_BTT_SKR_MINI_E3_V3_0.js": {
+        "version": "2.1.3",
+        "md5": "e71f5f974d6b3f43512ec882e43ba928",
+        "assetId": 892905140
+    },
     "builds/default.js": {
         "version": "2.1.3",
         "md5": "a11d2dec0f63853eb2ee7e6f856f4d84",
         "assetId": 869546023
+    },
+    "builds/default_BTT_SKR_MINI_E3_V3_0.js": {
+        "version": "2.1.3",
+        "md5": "166e9fb90e25333b34d60f91d0da2225",
+        "assetId": 892905204
     },
     "builds/manualBedMesh5x5.js": {
         "version": "2.1.3",
