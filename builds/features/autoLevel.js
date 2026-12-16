@@ -19,7 +19,8 @@ module.exports = {
             "RESTORE_LEVELING_AFTER_G28"
         ],
         disable: [
-            "Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN"
+            "Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN",
+            "MESH_BED_LEVELING" //must be disabled for auto-level BTT SKR had this enabled by default
         ]
     },
     configuration_adv: {
