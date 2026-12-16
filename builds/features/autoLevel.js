@@ -19,14 +19,13 @@ module.exports = {
             "RESTORE_LEVELING_AFTER_G28"
         ],
         disable: [
-            "Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN",
-            "BABYSTEP_ZPROBE_OFFSET"
+            "Z_MIN_PROBE_USES_Z_MIN_ENDSTOP_PIN"
         ]
     },
     configuration_adv: {
         enable: [
             "BABYSTEPPING",
-            "BABYSTEP_ZPROBE_OFFSET",
+            //"BABYSTEP_ZPROBE_OFFSET",
             "PROBE_OFFSET_WIZARD",
 
             //symmetrical
