@@ -10,3 +10,4 @@ module.exports = {
             ["GRID_MAX_POINTS_X", 5]
         ]
     }
+};
