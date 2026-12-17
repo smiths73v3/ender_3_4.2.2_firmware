@@ -1,10 +1,10 @@
-name: marlin_manual_build_SKR
+name: BTT_SKR_MINI_E3_V3_0_manual_build
 
 on:
   workflow_dispatch:
   push:
     paths:
-      - 'builds/base_BTT_SKR_MINI_E3_V3_0.js'
+      - 'builds/SKR_MINI_V3_0**'
 
 permissions:
   contents: write

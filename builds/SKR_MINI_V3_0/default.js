@@ -2,8 +2,8 @@ module.exports = {
     board_env: "STM32G0B1RE_btt",
     min_version: "2.1.3",
     meta: {
-        stable_name: "ender_3_SKR_M_E3_V3_0-{{marlin_version}}-default-{{uid}}",
-        nightly_name: "ender_3_SKR_M_E3_V3_0-{{current_date}}-default-{{uid}}"
+        stable_name: "SKR_M_E3_V3_0-{{marlin_version}}-default-{{uid}}",
+        nightly_name: "SKR_M_E3_V3_0-{{current_date}}-default-{{uid}}"
     },
     based_on: {
         repo: "https://github.com/MarlinFirmware/Configurations/",

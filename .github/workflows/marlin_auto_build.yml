@@ -3,7 +3,8 @@ name: marlin_auto_build
 on:
   push:
     paths:
-      - 'builds/**'
+      - 'builds/E3_4_2_2/**'
+      - 'builds/SKR_MINI_V3_0/**'
   schedule:
     - cron:  '30 3 * * *'
 

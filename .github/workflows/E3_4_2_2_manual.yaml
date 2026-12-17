@@ -1,10 +1,10 @@
-name: marlin_manual_build
+name: E3_4_2_2_manual_build
 
 on:
   workflow_dispatch:
   push:
     paths:
-      - 'builds/**'
+      - 'builds/E3_4_2_2/**'
 
 permissions:
   contents: write

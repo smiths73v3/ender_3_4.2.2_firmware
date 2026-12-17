@@ -1,5 +1,5 @@
 module.exports = {
-    extends: "builds/baseLin.js",
+    extends: "builds/E3_4_2_2/baseLin.js",
     include: "builds/features/manualBedMesh.js",
     meta: {
         stable_name: "ender_3_4.2.2-{{marlin_version}}-manual_mesh_7x7_lin-{{uid}}",
