@@ -26,7 +26,7 @@ module.exports = {
     configuration_adv: {
         enable: [
             "BABYSTEPPING",
-            //"BABYSTEP_ZPROBE_OFFSET",
+            "BABYSTEP_ZPROBE_OFFSET",
             "PROBE_OFFSET_WIZARD",
 
             //symmetrical
