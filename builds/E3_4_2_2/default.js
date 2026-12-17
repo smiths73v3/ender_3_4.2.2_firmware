@@ -1,9 +1,10 @@
 module.exports = {
     board_env: "STM32F103RE_creality",
-    min_version: "2.1.2",
+    board_name: "E3_4.2.2",
+    min_version: "2.1.3",
     meta: {
-        stable_name: "ender_3_4.2.2-{{marlin_version}}-default-{{uid}}",
-        nightly_name: "ender_3_4.2.2-{{current_date}}-default-{{uid}}"
+        stable_name: "{{board-name}}-{{marlin_version}}-default-{{uid}}",
+        nightly_name: "{{board-name}}-{{current_date}}-default-{{uid}}"
     },
     based_on: {
         repo: "https://github.com/MarlinFirmware/Configurations/",
