@@ -1,8 +1,8 @@
 module.exports = {
     extends: "builds/E3_4_2_2/default.js",
     meta: {
-        stable_name: "ender_3_4.2.2-{{marlin_version}}-base-{{uid}}",
-        nightly_name: "ender_3_4.2.2-{{current_date}}-base-{{uid}}"
+        stable_name: "{{board-name}}-{{marlin_version}}-base-{{uid}}",
+        nightly_name: "{{board-name}}-{{current_date}}-base-{{uid}}"
     },
     configuration: {
         enable: [
