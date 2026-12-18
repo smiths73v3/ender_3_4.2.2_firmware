@@ -3,8 +3,8 @@ module.exports = {
     board_name: "E3_4.2.2",
     min_version: "2.1.3",
     meta: {
-        stable_name: "{{board-name}}-{{marlin_version}}-default-{{uid}}",
-        nightly_name: "{{board-name}}-{{current_date}}-default-{{uid}}"
+        stable_name: "{{board_name}}-{{marlin_version}}-default-{{uid}}",
+        nightly_name: "{{board_name}}-{{current_date}}-default-{{uid}}"
     },
     based_on: {
         repo: "https://github.com/MarlinFirmware/Configurations/",
