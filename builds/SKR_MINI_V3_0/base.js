@@ -1,8 +1,8 @@
 module.exports = {
     extends: "builds/SKR_MINI_V3_0/default.js",
     meta: {
-        stable_name: "{{board-name}}-{{marlin_version}}-base-{{uid}}",
-        nightly_name: "{{board-name}}-{{current_date}}-base-{{uid}}"
+        stable_name: "{{board_name}}-{{marlin_version}}-base-{{uid}}",
+        nightly_name: "{{board_name}}-{{current_date}}-base-{{uid}}"
     },
     configuration: {
         enable: [
